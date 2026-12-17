@@ -1,6 +1,6 @@
 import { NodeConnectionTypes, type INodeType, type INodeTypeDescription } from 'n8n-workflow';
-import { userDescription } from './resources/user';
-import { companyDescription } from './resources/company';
+import { playerDescription } from './resources/player';
+import { clanDescription } from './resources/clan';
 
 export class Supercell implements INodeType {
 	description: INodeTypeDescription = {
@@ -33,18 +33,26 @@ export class Supercell implements INodeType {
 				noDataExpression: true,
 				options: [
 					{
-						name: 'User',
-						value: 'user',
+						name: 'Player',
+						value: 'player',
 					},
 					{
-						name: 'Company',
-						value: 'company',
+						name: 'Clan',
+						value: 'clan',
 					},
 				],
-				default: 'user',
+				default: 'clan',
 			},
-			...userDescription,
-			...companyDescription,
+			{
+				displayName: 'Tag',
+				name: 'tag',
+				type: 'string',
+				required: true,
+				default: '',
+				placeholder: '#9U2PL2JP'
+			},
+			...playerDescription,
+			...clanDescription,
 		],
 	};
 }

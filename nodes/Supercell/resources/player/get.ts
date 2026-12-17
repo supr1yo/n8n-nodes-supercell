@@ -5,7 +5,7 @@ const showOnlyForUserGet = {
 	resource: ['user'],
 };
 
-export const userGetDescription: INodeProperties[] = [
+export const playerGetDescription: INodeProperties[] = [
 	{
 		displayName: 'User ID',
 		name: 'userId',

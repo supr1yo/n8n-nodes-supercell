@@ -2,13 +2,13 @@ import type { INodeProperties } from 'n8n-workflow';
 import { companyGetManyDescription } from './getAll';
 
 const showOnlyForCompanies = {
-	resource: ['company'],
+	resource: ['clan'],
 };
 
-export const companyDescription: INodeProperties[] = [
+export const clanDescription: INodeProperties[] = [
 	{
-		displayName: 'Operation',
-		name: 'operation',
+		displayName: 'Clan',
+		name: 'clan',
 		type: 'options',
 		noDataExpression: true,
 		displayOptions: {

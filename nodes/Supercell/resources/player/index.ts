@@ -1,15 +1,15 @@
 import type { INodeProperties } from 'n8n-workflow';
 import { userCreateDescription } from './create';
-import { userGetDescription } from './get';
+import { playerGetDescription } from './get';
 
 const showOnlyForUsers = {
-	resource: ['user'],
+	resource: ['player'],
 };
 
-export const userDescription: INodeProperties[] = [
+export const playerDescription: INodeProperties[] = [
 	{
-		displayName: 'Operation',
-		name: 'operation',
+		displayName: 'Player',
+		name: 'player',
 		type: 'options',
 		noDataExpression: true,
 		displayOptions: {
@@ -55,6 +55,6 @@ export const userDescription: INodeProperties[] = [
 		],
 		default: 'getAll',
 	},
-	...userGetDescription,
+	...playerGetDescription,
 	...userCreateDescription,
 ];
